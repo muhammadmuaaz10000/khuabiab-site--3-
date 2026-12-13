@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khuabiab System | Restaurant management software for Pakistan</title>
+<meta name="description" content="POS, QR table ordering, recipe-based stock, reports and multi-branch control in one system. Made for Pakistani restaurants.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js"</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="promo">Free demo with <b>your own menu</b>. Setup and training included.</div>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="logo">KS</span>Khuabiab System</a>
+  <nav id="menu">
+    <a href="#problems">Why us</a>
+    <a href="#tour">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="wa" href="https://wa.me/923290847765" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3 3 6 6 6l1.5-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z" fill="currentColor"/></svg></a>
+  <a class="btn btn-dark" href="#demo">Book a demo</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Run your whole restaurant from one screen.</h1>
+    <div class="row">
+      <a class="btn btn-amber" href="#demo">Book a free demo</a>
+      <a class="btn btn-line" href="#tour">See how it works</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="blob" aria-hidden="true"></div>
+    <div class="frame" id="heroFrame"><img src="assets/dashboard-hero.webp" alt="Khuabiab System dashboard showing sales, orders and the live order feed" width="1064" height="505"></div>
+    <div class="ticket" aria-hidden="true"><i></i><b>New order</b><span>Table 4, 2 items</span></div>
+    <div class="ticket t2" aria-hidden="true"><i></i><b>Stock low</b><span>Chicken, 2 kg left</span></div>
+
+    <svg class="person waiter" viewBox="0 0 260 340" role="img" aria-label="A waiter carrying a dish">
+      <ellipse cx="118" cy="328" rx="64" ry="8" fill="#1c1712" opacity=".14"/>
+      <g class="body">
+        <rect x="94" y="236" width="24" height="84" rx="10" fill="#1c1712"/><rect x="126" y="236" width="24" height="84" rx="10" fill="#1c1712"/>
+        <ellipse cx="102" cy="322" rx="20" ry="8" fill="#3a2f26"/><ellipse cx="144" cy="322" rx="20" ry="8" fill="#3a2f26"/>
+        <path d="M86 152 Q66 192 80 222" stroke="#d4220f" stroke-width="22" stroke-linecap="round" fill="none"/>
+        <circle cx="80" cy="228" r="10" fill="#e8b48a"/>
+        <rect x="78" y="128" width="84" height="120" rx="34" fill="#d4220f"/>
+        <rect x="92" y="178" width="56" height="70" rx="10" fill="#ffab00"/><path d="M104 200h32" stroke="#e69a00" stroke-width="3" stroke-linecap="round"/>
+        <rect x="111" y="112" width="18" height="24" fill="#e8b48a"/>
+        <path d="M110 134l10 8 10-8-4 12h-12z" fill="#1c1712"/>
+        <circle cx="120" cy="96" r="30" fill="#e8b48a"/>
+        <circle cx="91" cy="100" r="6" fill="#e8b48a"/><circle cx="149" cy="100" r="6" fill="#e8b48a"/>
+        <path d="M89 92Q90 60 120 60Q151 60 151 92Q141 76 120 76Q99 76 89 92Z" fill="#2a1d14"/>
+        <circle class="eye" cx="109" cy="99" r="3.2" fill="#1c1712"/><circle class="eye" cx="131" cy="99" r="3.2" fill="#1c1712"/>
+        <circle cx="102" cy="108" r="4.5" fill="#f1a08a" opacity=".6"/><circle cx="138" cy="108" r="4.5" fill="#f1a08a" opacity=".6"/>
+        <path d="M110 110Q120 119 130 110" stroke="#1c1712" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        <g class="arm">
+          <path d="M156 152Q192 150 196 106" stroke="#d4220f" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <circle cx="196" cy="98" r="10" fill="#e8b48a"/>
+          <ellipse cx="196" cy="88" rx="54" ry="7" fill="#cfc6ba"/>
+          <path d="M158 86Q158 44 196 44Q234 44 234 86Z" fill="#f3efe8" stroke="#1c1712" stroke-width="2.4"/>
+          <circle cx="196" cy="40" r="5" fill="#1c1712"/>
+          <path class="steam s1" d="M186 30q-6-8 0-16t0-14" /><path class="steam s2" d="M198 30q-6-8 0-16t0-14"/><path class="steam s3" d="M210 30q-6-8 0-16t0-14"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="track"><div class="tg"><span>New order, Table 4</span><span>QR scanned, Table 2</span><span>Stock low: Chicken</span><span>Receipt printed</span><span>Shift closed, Rs. 0 difference</span><span>Branch 2 sales are up</span><span>Staff added: Kitchen lead</span></div><div class="tg"><span>New order, Table 4</span><span>QR scanned, Table 2</span><span>Stock low: Chicken</span><span>Receipt printed</span><span>Shift closed, Rs. 0 difference</span><span>Branch 2 sales are up</span><span>Staff added: Kitchen lead</span></div></div></div>
+
+<section class="clients">
+  <h2>Already running at</h2>
+  <ul><li>Adnan Foods</li><li>AZ Food Corner</li><li>Marhaba BBQ</li></ul>
+</section>
+
+<section id="problems" class="sec">
+  <h2>Sound familiar?</h2>
+  <div class="probs">
+    <article class="rv up"><h3>Paper slips get lost</h3><p>The waiter writes it, the kitchen misreads it. Here the order goes straight to the kitchen screen.</p></article>
+    <article class="rv up"><h3>Stock ends in the middle of a rush</h3><p>Every dish has a recipe. Each sale cuts the stock, so you know what to buy before it runs out.</p></article>
+    <article class="rv up"><h3>Cash never matches</h3><p>Open and close the drawer every shift. The report shows exactly where the difference came from.</p></article>
+    <article class="rv up"><h3>You cannot be everywhere</h3><p>Check sales, staff and stock of every branch from your phone, any time.</p></article>
+  </div>
+</section>
+
+<section id="tour" class="soft">
+  <div class="zin">
+    <h2>Everything you do in a day, in one place.</h2>
+    <article class="feat">
+      <div class="ft"><h3>See every order the second it lands</h3><p>Sales, orders, pending tickets and the live order feed. Walk-in, table or website, all in one list.</p><ul class="chips"><li>Live feed</li><li>Web ordering</li></ul></div>
+      <div class="fm"><span class="sticker">Live</span><div class="frame"><video src="assets/dashboard.mp4" poster="assets/dashboard.webp" muted loop playsinline preload="none"></video></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>Know which table is free, right now</h3><p>See every table on the floor. Seat guests, start an order, or print the table QR. Guests scan it and order from their own phone.</p><ul class="chips"><li>Table floor</li><li>QR table order</li></ul></div>
+      <div class="fm"><span class="sticker">Scan and order</span><div class="frame"><video src="assets/tables.mp4" poster="assets/tables.webp" muted loop playsinline preload="none"></video></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>Bill any order in a few taps</h3><p>Takeaway, delivery or dine-in. Add items, give a discount, take payment, and close the cash drawer with a report at the end of the shift.</p><ul class="chips"><li>POS</li><li>Cash drawer</li></ul></div>
+      <div class="fm"><span class="sticker">Fast billing</span><div class="frame"><video src="assets/pos.mp4" poster="assets/pos.webp" muted loop playsinline preload="none"></video></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>Know what each plate really costs</h3><p>Set a recipe for every dish. Stock drops as you sell. Track suppliers, unpaid bills and kitchen waste.</p><ul class="chips"><li>Recipe stock</li><li>Supplier khata</li></ul></div>
+      <div class="fm"><span class="sticker">No waste</span><div class="frame"><video src="assets/inventory.mp4" poster="assets/inventory.webp" muted loop playsinline preload="none"></video></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>Profit and loss, without a calculator</h3><p>Log rent, salary and bills. See net profit, best sellers, and the cash drawer report for every shift.</p><ul class="chips"><li>Reports</li><li>Expenses</li></ul></div>
+      <div class="fm"><span class="sticker">Profit</span><div class="frame"><video src="assets/reports.mp4" poster="assets/reports-poster.webp" muted loop playsinline preload="none"></video></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>Give each person only the access they need</h3><p>Invite your team, set their role, and assign them to a branch. A cashier sees the POS, not your profit.</p><ul class="chips"><li>Staff roles</li><li>Multiple branches</li></ul></div>
+      <div class="fm"><span class="sticker">Right access</span><div class="frame"><img src="assets/staff.webp" alt="Staff screen" loading="lazy"></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>See who did what, and when</h3><p>Every order and every change is saved with the time and the person. Nothing disappears quietly.</p><ul class="chips"><li>Audit logs</li></ul></div>
+      <div class="fm"><span class="sticker">Nothing hidden</span><div class="frame"><img src="assets/audit.webp" alt="Audit logs screen" loading="lazy"></div></div>
+    </article>
+    <article class="feat">
+      <div class="ft"><h3>The kitchen prints, the counter rings</h3><p>Thermal printers and cash drawers connect through one small app. A sound alert tells your team a new order has arrived.</p><ul class="chips"><li>Receipt printers</li><li>Sound alert</li></ul></div>
+      <div class="fm"><span class="sticker">Ding!</span><div class="frame"><img src="assets/printer.webp" alt="Printers screen" loading="lazy"></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>And all of this is included.</h2>
+  <ul class="grid">
+    <li class="rv up"><h3>Web ordering</h3><p>Your own page where customers order from home.</p></li>
+    <li class="rv up"><h3>QR table order</h3><p>Scan, order, done. No app needed.</p></li>
+    <li class="rv up"><h3>POS</h3><p>Fast billing for dine-in, takeaway and delivery.</p></li>
+    <li class="rv up"><h3>Recipe stock</h3><p>Stock falls with every dish you sell.</p></li>
+    <li class="rv up"><h3>Multiple branches</h3><p>One login for all your outlets.</p></li>
+    <li class="rv up"><h3>Staff roles</h3><p>Each person sees only their own work.</p></li>
+    <li class="rv up"><h3>Sound alerts</h3><p>A clear sound for each new order.</p></li>
+    <li class="rv up"><h3>Reports</h3><p>Sales, profit, best and worst dishes.</p></li>
+    <li class="rv up"><h3>Expenses</h3><p>Log rent, salary and bills in seconds.</p></li>
+    <li class="rv up"><h3>Customers</h3><p>See who orders often and how much they spend.</p></li>
+    <li class="rv up"><h3>Audit logs</h3><p>A record of every important change.</p></li>
+    <li class="rv up"><h3>Pair order</h3><p>Join two orders on one table or one bill.</p></li>
+  </ul>
+</section>
+
+<section class="sec soft">
+  <div class="learn">
+    <div>
+      <h2>You are not left alone with a new system.</h2>
+      <p>Adnan Foods, AZ Food Corner and Marhaba BBQ all started the same way: we set it up with them and stayed close in the first weeks. You get the same help.</p>
+    </div>
+    <ol>
+      <li><b>We load your menu and tables</b><span>Send us your menu, we add it for you.</span></li>
+      <li><b>We train your staff</b><span>Cashier, waiter and kitchen, each in their own session.</span></li>
+      <li><b>You go live</b><span>We stay on WhatsApp for the first weeks.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="pricing" class="sec">
+  <h2>Pick a plan. Pay 3 months upfront.</h2>
+  <div class="pricebox">
+  <div class="tablewrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th class="fh">Features</th>
+          <th><span class="pn">Starter</span><span class="pp">Rs. 5,000</span><span class="pc">per month</span><span class="pa">Rs. 15,000 for 3 months</span></th>
+          <th class="hl"><span class="tag">Most chosen</span><span class="pn">Growth</span><span class="pp">Rs. 9,000</span><span class="pc">per month</span><span class="pa">Rs. 27,000 for 3 months</span></th>
+          <th><span class="pn">Chain</span><span class="pp">Rs. 13,000</span><span class="pc">per month</span><span class="pa">Rs. 39,000 for 3 months</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="grp"><td colspan="4">Sell</td></tr>
+        <tr><td>Branches</td><td>1</td><td class="hl">Up to 3</td><td>Unlimited</td></tr>
+        <tr><td>POS</td><td><i class="y"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr><td>QR table order</td><td><i class="y"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr><td>Kitchen screen</td><td><i class="y"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr><td>Web ordering</td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr class="grp"><td colspan="4">Control</td></tr>
+        <tr><td>Recipe stock and suppliers</td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr><td>Expenses and profit report</td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr><td>Reports</td><td>Basic</td><td class="hl">Full</td><td>Full</td></tr>
+        <tr><td>Customer list</td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr class="grp"><td colspan="4">Team</td></tr>
+        <tr><td>Staff members</td><td>Up to 3</td><td class="hl">Up to 15</td><td>Unlimited</td></tr>
+        <tr><td>Roles and permissions</td><td>Basic</td><td class="hl">Full</td><td>Full</td></tr>
+        <tr><td>Audit logs</td><td><i class="n"></i></td><td class="hl"><i class="n"></i></td><td><i class="y"></i></td></tr>
+        <tr class="grp"><td colspan="4">Support</td></tr>
+        <tr><td>Setup and training</td><td><i class="y"></i></td><td class="hl"><i class="y"></i></td><td><i class="y"></i></td></tr>
+        <tr><td>WhatsApp support</td><td>Standard</td><td class="hl">Standard</td><td>Priority</td></tr>
+        <tr><td>Custom setup</td><td><i class="n"></i></td><td class="hl"><i class="n"></i></td><td><i class="y"></i></td></tr>
+        <tr class="ctarow"><td></td>
+          <td><a class="btn btn-line" href="#demo">Book a demo</a></td>
+          <td class="hl"><a class="btn btn-amber" href="#demo">Book a demo</a></td>
+          <td><a class="btn btn-line" href="#demo">Book a demo</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="addband"><p class="addt">Add to any plan</p><ul class="addons"><li><span>Extra branch</span><b>Rs. 2,500</b><small>per month</small></li><li><span>Branded website setup</span><b>Rs. 10,000</b><small>one time</small></li><li><span>Printer and hardware setup</span><b>Rs. 3,000</b><small>one time</small></li><li><span>Extra staff training day</span><b>Rs. 2,000</b><small>per day</small></li></ul></div>
+  </div>
+</section>
+
+<section id="faq" class="sec">
+  <h2>Questions owners ask us</h2>
+  <div class="faqwrap">
+    <div class="faqart" aria-hidden="true">
+      <svg class="owner" viewBox="0 0 260 300">
+        <circle cx="130" cy="150" r="120" fill="#ffab00"/>
+        <g class="body">
+          <path d="M44 300Q44 204 130 198Q216 204 216 300Z" fill="#1c1712"/>
+          <path d="M112 198L130 228L148 198Z" fill="#fff"/>
+          <rect x="118" y="170" width="24" height="32" fill="#d9a37a"/>
+          <path d="M204 262Q232 196 166 172" stroke="#1c1712" stroke-width="26" stroke-linecap="round" fill="none"/>
+          <circle cx="160" cy="168" r="12" fill="#d9a37a"/>
+          <circle cx="88" cy="138" r="7" fill="#d9a37a"/><circle cx="172" cy="138" r="7" fill="#d9a37a"/>
+          <circle cx="130" cy="132" r="42" fill="#d9a37a"/>
+          <path d="M88 128Q90 80 130 80Q172 80 172 128Q158 102 130 102Q102 102 88 128Z" fill="#1c1712"/>
+          <path d="M104 120q11-8 22 0M134 120q11-8 22 0" stroke="#1c1712" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <circle cx="115" cy="137" r="12" fill="none" stroke="#1c1712" stroke-width="3"/><circle cx="145" cy="137" r="12" fill="none" stroke="#1c1712" stroke-width="3"/><path d="M127 137h6" stroke="#1c1712" stroke-width="3"/>
+          <circle class="eye" cx="115" cy="138" r="3.2" fill="#1c1712"/><circle class="eye" cx="145" cy="138" r="3.2" fill="#1c1712"/>
+          <path d="M121 158h18" stroke="#1c1712" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <span class="bub b1">How much?</span><span class="bub b2">How long?</span><span class="bub b3">Staff?</span><span class="bub b4">Stock?</span>
+    </div>
+    <div class="faq" id="faq-list">
+    <details><summary>How much does it cost?</summary><p>Plans start at Rs. 5,000 a month. You pay the first 3 months together, then monthly. See the table above.</p></details>
+    <details><summary>What do I need to start?</summary><p>A phone, tablet or computer with internet. For receipts you also need a thermal printer, and we help you choose one.</p></details>
+    <details><summary>How long does setup take?</summary><p>Most restaurants are ready in 2 to 3 days. We load your menu and tables, and train your staff.</p></details>
+    <details><summary>Will my staff be able to use it?</summary><p>Yes. The screens are simple, and we train the cashier, waiter and kitchen in short sessions.</p></details>
+
+    <details hidden><summary>Can I see my sales from my phone?</summary><p>Yes. Sales, orders and reports open on any phone, so you can check from home.</p></details>
+    <details hidden><summary>Can I run more than one branch?</summary><p>Yes. Growth gives you up to 3 branches and Chain has no limit. You can also add a branch to any plan.</p></details>
+    <details hidden><summary>Does it track my stock and food cost?</summary><p>Yes. You set a recipe for each dish. Every sale cuts the stock, and reports show your food cost and waste.</p></details>
+    <details hidden><summary>Can customers order by scanning a QR on the table?</summary><p>Yes. The guest scans the table QR and orders from their phone. No app to download.</p></details>
+    <details hidden><summary>Can it print kitchen and bill receipts?</summary><p>Yes, on thermal printers. A small app on the counter computer connects the printer and cash drawer.</p></details>
+    <details hidden><summary>Can I take takeaway and delivery orders?</summary><p>Yes. The POS takes takeaway, delivery and dine-in orders in the same place.</p></details>
+    <details hidden><summary>Can I stop staff from seeing my profit?</summary><p>Yes. Each person gets a role. A cashier sees the POS, not your reports.</p></details>
+    <details hidden><summary>How do I know if someone changes or deletes an order?</summary><p>The audit log records every order and change with the time and the person's name.</p></details>
+    <details hidden><summary>Will my cash drawer match every day?</summary><p>You open and close the drawer every shift. The shift report shows sales, expenses and any difference.</p></details>
+    <details hidden><summary>Can I move my menu from my old system?</summary><p>Yes. Send your menu in any form, even a photo, and we load it for you.</p></details>
+    <details hidden><summary>Why do I pay 3 months upfront?</summary><p>Setup and training take real time from our team. The first 3 months cover that.</p></details>
+    <details hidden><summary>Who owns my data?</summary><p>You do. You can export your reports any time.</p></details>
+    <details hidden><summary>What if I need help after going live?</summary><p>Message us on WhatsApp. Chain plan customers get priority replies.</p></details>
+    <details hidden><summary>Can I change my plan later?</summary><p>Yes. Tell us on WhatsApp and we move you to the plan that fits.</p></details>
+    <details hidden><summary>Is there a free demo?</summary><p>Yes. Book it with the form below and we show you the system with your own menu.</p></details>
+  </div>
+  </div>
+</section>
+
+<section id="demo" class="sec cta">
+  <div class="cta-in">
+    <div class="cta-art">
+      <h2>See it with your own menu.</h2>
+      <svg class="person chef" viewBox="0 0 300 330" role="img" aria-label="A chef tossing food in a pan">
+        <circle cx="132" cy="170" r="120" fill="#ffab00"/>
+        <ellipse cx="128" cy="322" rx="64" ry="7" fill="#000" opacity=".25"/>
+        <g class="body">
+          <rect x="102" y="240" width="24" height="76" rx="10" fill="#3a2f26"/><rect x="134" y="240" width="24" height="76" rx="10" fill="#3a2f26"/>
+          <ellipse cx="110" cy="318" rx="20" ry="8" fill="#1c1712"/><ellipse cx="152" cy="318" rx="20" ry="8" fill="#1c1712"/>
+          <path d="M92 156Q68 190 98 214" stroke="#fff" stroke-width="22" stroke-linecap="round" fill="none"/><circle cx="102" cy="214" r="10" fill="#e8b48a"/>
+          <rect x="86" y="132" width="84" height="116" rx="32" fill="#fff"/>
+          <circle cx="128" cy="176" r="4" fill="#ffab00"/><circle cx="128" cy="198" r="4" fill="#ffab00"/><circle cx="128" cy="220" r="4" fill="#ffab00"/>
+          <rect x="119" y="116" width="18" height="22" fill="#e8b48a"/>
+          <path d="M112 136l16 12 16-12-6-6h-20z" fill="#d4220f"/>
+          <circle cx="128" cy="100" r="30" fill="#e8b48a"/>
+          <circle cx="99" cy="104" r="6" fill="#e8b48a"/><circle cx="157" cy="104" r="6" fill="#e8b48a"/>
+          <circle cx="102" cy="52" r="20" fill="#fff"/><circle cx="128" cy="44" r="24" fill="#fff"/><circle cx="154" cy="52" r="20" fill="#fff"/>
+          <rect x="102" y="56" width="52" height="22" rx="4" fill="#fff" stroke="#e5ddd0" stroke-width="2"/>
+          <circle class="eye" cx="117" cy="103" r="3.2" fill="#1c1712"/><circle class="eye" cx="139" cy="103" r="3.2" fill="#1c1712"/>
+          <path d="M112 116Q128 126 144 116" stroke="#1c1712" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <path d="M116 112q12-6 24 0" stroke="#2a1d14" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <g class="pan">
+            <path d="M164 156Q198 160 202 196" stroke="#fff" stroke-width="22" stroke-linecap="round" fill="none"/>
+            <rect x="202" y="192" width="34" height="8" rx="4" fill="#1c1712"/>
+            <ellipse cx="254" cy="198" rx="32" ry="8" fill="#2a2420"/>
+            <circle cx="202" cy="196" r="10" fill="#e8b48a"/>
+          </g>
+          <circle class="food f1" cx="242" cy="186" r="8" fill="#d4220f"/>
+          <circle class="food f2" cx="258" cy="188" r="7" fill="#fff4cc"/>
+          <circle class="food f3" cx="250" cy="184" r="6" fill="#4f8a3c"/>
+        </g>
+      </svg>
+    </div>
+    <form id="demoForm" novalidate>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone number<input name="phone" type="tel" required autocomplete="tel" placeholder="03xx xxxxxxx"></label>
+      <label>Restaurant name<input name="rest" required></label>
+      <label>How many branches?<select name="br"><option>1</option><option>2 to 3</option><option>4 or more</option></select></label>
+      <button class="btn btn-amber" type="submit">Book my demo on WhatsApp</button>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="fb">
+      <a class="brand" href="#top"><span class="logo">KS</span>Khuabiab System</a>
+      <p>Run your restaurant, not your paperwork.</p>
+      <a class="btn btn-amber" href="https://wa.me/923290847765">Chat on WhatsApp</a>
+    </div>
+    <div><h4>Explore</h4><a href="#tour">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+    <div><h4>Get started</h4><a href="#demo">Book a demo</a><a href="https://wa.me/923290847765">+92 329 0847765</a></div>
+  </div>
+  <div class="word" aria-hidden="true">Khuabiab</div>
+  <p class="fine">&copy; 2026 Khuabiab System. Made in Pakistan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
